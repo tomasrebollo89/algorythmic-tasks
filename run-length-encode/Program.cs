@@ -18,28 +18,25 @@ Console.WriteLine("=================");
 Console.Write("Please introduce the string: ");
 var input = Console.ReadLine() ?? "";
 var output = new StringBuilder();
+var buffer = input[0];
+var count = 1;
 
-for (int i = 0; i < input.Length; i++)
+for (int i = 1; i < input.Length; i++)
 {
-    var buffer = input[i];
-    var currentCount = 1;
-    output.Append(buffer);
-    var shiftedInput = input.Substring(i+1);
-
-    for (int j = 0; j < shiftedInput.Length; j++)
+    if (input[i].Equals(buffer))
     {
-        var currentChar = shiftedInput[j];
-        if (buffer == currentChar)
-        {
-            currentCount++;
-        }
-        else
-        {
-            break;
-        }
+        count++;
     }
-    output.Append(currentCount);
-    i += currentCount-1;
+    else
+    {
+        output.Append(buffer);
+        output.Append(count);
+        buffer = input[i];
+        count = 1;
+    }
 }
 
-Console.Write($"Result is {output}");
+output.Append(buffer);
+output.Append(count);
+
+Console.WriteLine($"Result is {output}");
