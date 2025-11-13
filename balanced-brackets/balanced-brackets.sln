@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "balanced-brackets", "balanced-brackets.csproj", "{C8572D8E-700F-7A5F-B29A-F6B809AE9075}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C8572D8E-700F-7A5F-B29A-F6B809AE9075}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8572D8E-700F-7A5F-B29A-F6B809AE9075}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8572D8E-700F-7A5F-B29A-F6B809AE9075}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8572D8E-700F-7A5F-B29A-F6B809AE9075}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C2F1AED-B717-4F83-A8B9-61276F3CBDDE}
+	EndGlobalSection
+EndGlobal
